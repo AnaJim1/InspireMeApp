@@ -1,0 +1,150 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0; 
+  padding: 0;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 12px;
+  width: 350px;
+  text-align: center;
+  display: none;
+}
+
+h1, h2 { 
+  margin-bottom: 15px; 
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+button {
+  width: 95%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #fff;
+  color: #2575fc;
+  font-weight: bold;
+}
+
+button:hover { 
+  opacity: 0.9; 
+}
+
+.link {
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #fff;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.quote-box {
+  background: rgba(255,255,255,0.2);
+  padding: 15px;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+.settings-list {
+  text-align: left;
+  margin: 10px 0;
+}
+
+.settings-list div {
+  background: rgba(255,255,255,0.2);
+  padding: 10px;
+  border-radius: 8px;
+  margin: 5px 0;
+  cursor: pointer;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0; 
+  padding: 0;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  border-radius: 12px;
+  width: 350px;
+  text-align: center;
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+button {
+  width: 95%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #fff;
+  color: #2575fc;
+  font-weight: bold;
+}
+
+button:hover { 
+  opacity: 0.9; 
+}
+
+.link {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #fff;
+}
+
+.link a { color: #fff; text-decoration: underline; }
+
+.quote-box {
+  background: rgba(255,255,255,0.2);
+  padding: 15px;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+.settings-list {
+  text-align: left;
+  margin: 10px 0;
+}
+
+.settings-list div {
+  background: rgba(255,255,255,0.2);
+  padding: 10px;
+  border-radius: 8px;
+  margin: 5px 0;
+}

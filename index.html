@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InspireMe App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Landing Page -->
+  <div id="landing" class="container" style="display:block;">
+    <h1>InspireMe</h1>
+    <p>Daily motivation in one tap.</p>
+    <button onclick="showPage('login')">Login</button>
+    <button onclick="showPage('signup')">Sign Up</button>
+  </div>
+
+  <!-- Login Page -->
+  <div id="login" class="container">
+    <h2>Login</h2>
+    <input type="email" id="loginEmail" placeholder="Email">
+    <input type="password" id="loginPass" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <span class="link" onclick="showPage('signup')">Don’t have an account? Sign up</span>
+  </div>
+
+  <!-- Sign Up Page -->
+  <div id="signup" class="container">
+    <h2>Sign Up</h2>
+    <input type="text" id="signupName" placeholder="Name">
+    <input type="email" id="signupEmail" placeholder="Email">
+    <input type="password" id="signupPass" placeholder="Password">
+    <input type="password" id="signupConfirm" placeholder="Confirm Password">
+    <button onclick="signup()">Sign Up</button>
+    <span class="link" onclick="showPage('login')">Already have an account? Login</span>
+  </div>
+
+  <!-- Dashboard -->
+  <div id="dashboard" class="container">
+    <h2>Welcome, <span id="userName"></span> 👋</h2>
+    <div class="quote-box" id="quoteBox">Click "New Quote" to get inspired.</div>
+    <button onclick="newQuote()">New Quote</button>
+    <button onclick="showPage('settings')">Settings</button>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <!-- Settings -->
+  <div id="settings" class="container">
+    <h2>Settings ⚙️</h2>
+    <div class="settings-list">
+      <div>Dark Mode (coming soon)</div>
+      <div>Push Notifications (coming soon)</div>
+      <div>Edit Profile (coming soon)</div>
+      <div>Language (coming soon)</div>
+    </div>
+    <button onclick="showPage('dashboard')">Back</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InspireMe - Landing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>InspireMe</h1>
+    <p>Daily motivation in one tap.</p>
+    <a href="login.html"><button>Login</button></a>
+    <a href="signup.html"><button>Sign Up</button></a>
+  </div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InspireMe - Landing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>InspireMe</h1>
+    <p>Daily motivation in one tap.</p>
+    <a href="login.html"><button>Login</button></a>
+    <a href="signup.html"><button>Sign Up</button></a>
+  </div>
+</body>
+</html>
